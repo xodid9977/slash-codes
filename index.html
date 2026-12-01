@@ -42,6 +42,7 @@ section{display:grid;gap:12px}
 .tag{font-size:.7rem;padding:0 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap;margin-left:4px}
 .tag.x{border-color:var(--warn);color:var(--warn)}
 .tag.o{border-color:var(--ok);color:var(--ok)}
+.tag.g{border-color:var(--accent);color:var(--accent)}
 button.copy{font:inherit;font-size:.75rem;background:none;border:1px solid var(--line);border-radius:6px;color:var(--fg);padding:2px 8px;cursor:pointer;align-self:start}
 button.copy:hover,button.copy:focus-visible{border-color:var(--accent);color:var(--accent)}
 .alt{grid-column:1/-1;font-size:.82rem}
@@ -69,10 +70,10 @@ a{color:var(--accent)}
   <div class="how">
     <div><b>어디서 쓰나</b>ChatGPT(또는 Claude)에 Higgsfield 앱을 연결한 채팅창</div>
     <div><b>어떻게 쓰나</b>사진 첨부 후 <span class="code">@Higgsfield /product-spin</span>처럼 입력</div>
-    <div><b>비용</b>GPT 기본 기능이 아니라 Higgsfield 서비스라 생성할 때 Higgsfield 크레딧이 차감됩니다</div>
+    <div><b>비용</b>이미지·영상 코드는 Higgsfield 크레딧이 차감됩니다. 글쓰기 단축어는 앱 없이 무료</div>
   </div>
 
-  <div class="note"><b>표시 읽는 법</b> — <span class="tag o">등록</span> Higgsfield가 정해 둔 프롬프트·모델로 돌아가는 코드. <span class="tag x">미등록</span> 등록되지 않은 단어라 그 단어를 프롬프트 삼아 일반 생성으로 처리되는 코드. 미등록 코드도 결과는 나오지만 매번 들쭉날쭉합니다. 유튜브 포스트의 <span class="code">/showcase</span>, <span class="code">/anime</span>, 해외 가이드의 <span class="code">/fpvdrone</span> 등이 여기에 해당해서, 옆에 가장 가까운 등록 코드를 적어 두었습니다.</div>
+  <div class="note"><b>표시 읽는 법</b> — <span class="tag o">등록</span> Higgsfield가 정해 둔 프롬프트·모델로 돌아가는 코드. <span class="tag g">GPT 단축어</span> 앱 없이 ChatGPT·Claude에 바로 쓰는 글쓰기 단축어. 공식 기능은 아니고 GPT가 단어 뜻을 알아듣고 따르는 방식이라 무료지만 결과가 매번 조금씩 다릅니다. <span class="tag x">미등록</span> 등록되지 않은 단어라 그 단어를 프롬프트 삼아 일반 생성으로 처리되는 코드. 미등록 코드도 결과는 나오지만 매번 들쭉날쭉합니다. 유튜브 포스트의 <span class="code">/showcase</span>, <span class="code">/anime</span>, 해외 가이드의 <span class="code">/fpvdrone</span> 등이 여기에 해당해서, 옆에 가장 가까운 등록 코드를 적어 두었습니다.</div>
 
   <div class="bar">
     <input id="q" type="search" placeholder="검색: 회전, 360, 할로윈, 사이트, 클론, spin…" autocomplete="off" aria-label="코드 검색">
@@ -82,7 +83,7 @@ a{color:var(--accent)}
   <div id="sections"></div>
 
   <footer>
-    <p>출처: 유튜브 ‘신영선의 AI탐구’ 게시물 2건, <a href="https://higgsfield.ai/mcp?tab=chatgpt" target="_blank" rel="noopener">Higgsfield MCP 공식 페이지</a>, <a href="https://openai.com/business/plugins/higgsfield/" target="_blank" rel="noopener">OpenAI Higgsfield 플러그인 페이지</a>, <a href="https://videoaihub.substack.com/p/24-useful-higgsfield-chatgpt-commands" target="_blank" rel="noopener">24 Useful Higgsfield + ChatGPT Commands</a>, <a href="https://theworkflowlab.ai/tutorials/higgsfield-chatgpt-product-video-commands" target="_blank" rel="noopener">The Workflow Lab 가이드</a>. 등록 여부와 미리보기는 2026-11-30에 Higgsfield 카탈로그를 직접 조회한 결과입니다.</p>
+    <p>출처: 유튜브 ‘신영선의 AI탐구’ 게시물 2건, <a href="https://higgsfield.ai/mcp?tab=chatgpt" target="_blank" rel="noopener">Higgsfield MCP 공식 페이지</a>, <a href="https://openai.com/business/plugins/higgsfield/" target="_blank" rel="noopener">OpenAI Higgsfield 플러그인 페이지</a>, <a href="https://videoaihub.substack.com/p/24-useful-higgsfield-chatgpt-commands" target="_blank" rel="noopener">24 Useful Higgsfield + ChatGPT Commands</a>, <a href="https://theworkflowlab.ai/tutorials/higgsfield-chatgpt-product-video-commands" target="_blank" rel="noopener">The Workflow Lab 가이드</a>, 글쓰기 단축어는 <a href="https://adsensefarm.kr/chatgpt-prompt-guide/" target="_blank" rel="noopener">애드센스팜 챗GPT 명령어 총정리</a>와 <a href="https://jab-guyver.co.kr/7432" target="_blank" rel="noopener">ChatGPT 프롬프트 명령어 70개</a>. 등록 여부와 미리보기는 2026-11-30에 Higgsfield 카탈로그를 직접 조회한 결과입니다.</p>
     <p>미리보기 이미지와 영상은 Higgsfield가 공개한 프리셋 샘플입니다. 제품·인물 레시피 코드와 미등록 코드는 공식 샘플이 없어, 결과의 구도와 분위기만 보여주는 예시 그림을 Three.js로 직접 그렸습니다. 실제 생성 결과는 실사입니다.</p>
   </footer>
 </div>
@@ -337,9 +338,38 @@ a{color:var(--accent)}
     };
     step();
   }
+  /* 글쓰기 단축어용: 채팅 말풍선 두 개(입력 → 결과)를 2D로 그린다 */
+  function wrap(g, text, x, y, maxW, lh, maxLines) {
+    let line = '', n = 0;
+    for (const ch of text) {
+      if (g.measureText(line + ch).width > maxW && line) { if (++n > maxLines) return y; g.fillText(line, x, y); y += lh; line = ''; }
+      line += ch;
+    }
+    if (n < maxLines) g.fillText(line, x, y);
+    return y + lh;
+  }
+  function bubble(g, x, y, w, h, fill) { g.fillStyle = fill; g.beginPath(); g.roundRect ? g.roundRect(x, y, w, h, 12) : g.rect(x, y, w, h); g.fill(); }
+  function chatCard(ex) {
+    const [inp, out] = ex.split(' → ');
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const g = cv.getContext('2d');
+    g.fillStyle = '#eef1f5'; g.fillRect(0, 0, W, H);
+    const F = '"IBM Plex Sans KR", sans-serif';
+    bubble(g, 70, 18, 236, 86, '#2a5bd7');
+    g.fillStyle = '#ffffff'; g.font = '600 13px ' + F; wrap(g, inp, 84, 42, 208, 19, 3);
+    bubble(g, 14, 120, 250, 92, '#ffffff');
+    g.fillStyle = '#5d6470'; g.font = '600 10px ' + F; g.fillText('GPT', 28, 140);
+    g.fillStyle = '#17191d'; g.font = '500 13px ' + F; wrap(g, out, 28, 160, 222, 19, 2);
+    g.fillStyle = '#9aa2ad'; g.font = '500 10px sans-serif'; g.fillText('예시', W - 34, H - 8);
+    return cv.toDataURL('image/png');
+  }
   window.PV = {
     has: k => k in SPEC,
     fill(root) {
+      (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => root.querySelectorAll('img[data-chat]').forEach(img => {
+        const k = 'chat:' + img.dataset.chat;
+        if (!cache.has(k)) cache.set(k, chatCard(img.dataset.chat));
+        img.src = cache.get(k);
+      }));
       const imgs = root.querySelectorAll('img[data-pv]');
       queue.length = 0;
       imgs.forEach(img => { const k = img.dataset.pv; if (cache.has(k) && cache.get(k)) img.src = cache.get(k); else queue.push(img); });
@@ -477,6 +507,8 @@ const S=[
 ["/🕯️","이모지 코드: 촛불","셀카 → 촛불 분위기 연출"]]},
 
 {id:"wf",t:"영상·광고 제작 워크플로",d:"여러 단계를 자동으로 이어 주는 코드. Higgsfield 공식 페이지 기준.",k:R,items:[
+["/thumbnail-generation","유튜브·인스타 썸네일 제작","셀카 + 영상 주제 → 16:9 클릭 유도 썸네일"],
+["/product-photoshoot","제품 화보·배너·캐러셀 촬영","제품 사진 → 스튜디오·라이프스타일 화보 세트"],
 ["/ugc-video","크리에이터 리뷰·언박싱·튜토리얼 UGC","제품 페이지 링크 → 리뷰하는 크리에이터 영상"],
 ["/ugc-flow","크리에이터형 제품 리뷰","제품 설명 + 사진 → 리뷰 영상"],
 ["/unboxing-ugc-skill","언박싱 UGC","상품 사진 → 상자 열며 리액션하는 영상"],
@@ -537,6 +569,87 @@ const S=[
 ["/use-touchdesigner","터치디자이너 연동","이미지·영상 → 실시간 비주얼"],
 ["/color-grading","색보정 (DaVinci Resolve)","영상 → 시네마틱 색감"]]},
 
+{id:"novel",t:"소설·스토리 쓰기",d:"ChatGPT·Claude 채팅창에 그대로 입력. 앱 연결 없이 무료로 쓰는 프롬프트 단축어입니다.",k:"gpt",items:[
+["/story","스토리텔링 형식으로 쓰기","/story 비 오는 날 우산을 잃어버린 고양이 → 기승전결이 있는 짧은 이야기"],
+["/storymode","경험 메모를 이야기 흐름으로","/storymode 첫 출근, 지각, 팀장님 커피 → 하루를 따라가는 수필"],
+["/monologue","혼잣말 독백으로","/monologue 이별 다음 날 아침의 주인공 → 1인칭 속마음 독백"],
+["/dialogue","대화 형식으로","/dialogue 탐정과 용의자 → 대사만으로 흐르는 심문 장면"],
+["/descriptive","장면을 구체적·풍부하게 묘사","/descriptive 새벽 시장 → 냄새·소리·색까지 담은 묘사"],
+["/visual","장면이 떠오르게 시각적으로","/visual 폐허가 된 놀이공원 → 영화 장면처럼 그려지는 문단"],
+["/reframe","다른 시점에서 다시 쓰기","/reframe 신데렐라를 계모 시점으로 → 같은 사건, 다른 화자"],
+["/analogy","비유와 예시 넣기","/analogy 첫사랑의 설렘 → 비유가 살아 있는 문장"],
+["/tone:shocking","충격·반전 톤","/tone:shocking 평범한 가족 이야기 → 마지막 줄 반전"],
+["/tone:empathetic","공감 톤","/tone:empathetic 퇴사를 고민하는 주인공 → 위로가 되는 문체"],
+["/outline","목차·개요 짜기","/outline 판타지 장편 10화 → 화별 줄거리 개요"],
+["/expand","설명·장면 보충","/expand 3줄짜리 시놉시스 → 장면이 늘어난 한 챕터"],
+["ALT3","세 가지 방향 제안","ALT3 주인공이 비밀을 알게 되는 장면 → 정보형·경험형·질문형 3안"],
+["/brainstorm100","아이디어 100개","/brainstorm100 웹소설 소재 → 10개 장르별 아이디어 100개"],
+["SCAMPER","기존 아이디어 7가지로 변형","SCAMPER 흔한 회귀물 설정 → 비틀어 본 7가지 변주"],
+["REMIX","두 콘셉트 결합","REMIX 좀비물 + 요리 예능 → 섞은 이야기 아이디어 5개"],
+["/angles","여러 관점으로 풀기","/angles 같은 사고 장면 → 목격자·가해자·피해자 시점"]]},
+
+{id:"write",t:"글쓰기·교정·요약",d:"초안을 붙여 넣고 앞에 단축어를 붙이면 됩니다. 공식 기능은 아니고 GPT가 단어 뜻대로 따르는 방식입니다.",k:"gpt",items:[
+["/human","AI 느낌을 빼고 자연스럽게","/human 딱딱한 AI 초안 → 사람이 쓴 듯한 말투"],
+["/rewrite","의미는 두고 표현만 바꾸기","/rewrite 자기소개 문단 → 같은 내용, 새 문장"],
+["/rewrite:GenZ","Z세대 말투로","/rewrite:GenZ 공지문 → 요즘 말투 버전"],
+["/improve","가독성·흐름 개선","/improve 긴 블로그 문단 → 읽기 쉬운 문단"],
+["/shorten","분량 줄이기","/shorten 1,000자 소개글 → 300자"],
+["/simplify","전문용어를 쉬운 말로","/simplify 보험 약관 → 초등학생도 아는 말"],
+["/clarify","모호한 문장 명확하게","/clarify ‘적절히 처리 바랍니다’ → 무엇을 언제까지 할지 분명한 문장"],
+["/proofread","맞춤법·띄어쓰기만 교정","/proofread 원고 → 내용은 그대로, 오탈자만 수정"],
+["/deduplicate","중복 설명 합치기","/deduplicate 반복이 많은 보고서 → 한 번씩만"],
+["/preserveedit","정한 범위만 수정","/preserveedit 반말만 존댓말로 → 나머지는 그대로"],
+["/formal","격식 있는 업무 문장","/formal 카톡 메모 → 공문 톤"],
+["/casual","편한 대화체","/casual 보도자료 → 친구에게 말하듯"],
+["/tonechange","글 분위기 바꾸기","/tonechange 진지 → 유쾌 → 같은 글, 다른 분위기"],
+["/brandvoice","브랜드 말투 맞추기","/brandvoice 우리 브랜드 예시 3개 + 새 공지 → 같은 말투"],
+["/polite","요청을 정중하게","/polite ‘빨리 보내주세요’ → 정중한 요청 메일"],
+["TLDR","3문장 이내 요약","TLDR 긴 기사 → 핵심 세 줄"],
+["/keypoints","핵심 5개 추출","/keypoints 회의록 → 결정 사항 5개"],
+["ELI5","아주 쉽게 설명","ELI5 블록체인 → 다섯 살도 아는 설명"],
+["CRITIQUE","명확성·설득력 검토","CRITIQUE 제안서 → 약한 부분과 고칠 점"],
+["/factcheck","검증할 주장 뽑기","/factcheck 칼럼 → 확인이 필요한 문장 목록"],
+["/consistency","숫자·날짜·용어 충돌 찾기","/consistency 소설 원고 → 인물 나이·날짜가 어긋난 곳"],
+["/missing","빠진 정보 찾기","/missing 행사 안내문 → 장소·시간 등 누락 항목"],
+["/claimcheck","과장 표현 점검","/claimcheck 광고 문구 → ‘100% 효과’ 같은 위험 표현"]]},
+
+{id:"sns",t:"블로그·SNS·카피",d:"주제나 초안 앞에 붙여 쓰는 콘텐츠 제작용 단축어입니다.",k:"gpt",items:[
+["/hook","첫 문장을 강한 후킹으로","/hook 다이어트 글 → ‘3일 만에 그만둔 사람만 보세요’"],
+["HOOKS10","도입 문장 10개","HOOKS10 재테크 영상 → 공감·질문·의외성 훅 10개"],
+["/improvehooks","기존 훅 5가지로 개선","/improvehooks 내 첫 문장 → 더 센 버전 5개"],
+["/headline","클릭 부르는 제목 후보","/headline 캠핑 후기 → 제목 후보 목록"],
+["TITLES10","본문에 맞는 제목 10개","TITLES10 블로그 초안 → 제목 10개"],
+["IDEAS10","콘텐츠 주제 10개","IDEAS10 30대 직장인 재테크 → 주제 10개"],
+["/framework:AIDA","주목·흥미·욕구·행동 구조","/framework:AIDA 텀블러 → 광고 카피 4단 구성"],
+["/framework:PAS","문제·자극·해결 구조","/framework:PAS 탈모 샴푸 → 문제 제기형 카피"],
+["/listicle","숫자형 목록 글","/listicle 제주 맛집 → ‘꼭 가야 할 7곳’"],
+["/FAQ","질문·답변 형식","/FAQ 신제품 → 자주 묻는 질문 10개"],
+["/cta","마무리 행동 유도 5개","/cta 클래스 홍보 → ‘지금 신청하기’ 류 문장 5개"],
+["/commentbait","댓글 참여 유도","/commentbait 여행 글 → ‘여러분의 인생 여행지는?’"],
+["/curiosity","궁금증 유발 구성","/curiosity 다이어트 팁 → 끝까지 읽게 만드는 구성"],
+["/objection","예상 반론 먼저 해소","/objection 비싼 강의 → ‘비싸지 않나요?’에 미리 답"],
+["/testimonial","후기·리뷰 형태","/testimonial 화장품 → 사용 후기 스타일 글"],
+["/keywordinject","키워드 자연스럽게 넣기","/keywordinject ‘홈카페, 원두’ → 키워드가 녹아든 글"],
+["/keywordideas","연관 키워드 20개","/keywordideas 캠핑 → 검색 키워드 후보 20개"],
+["/blogoutline","블로그 목차","/blogoutline 전세 사기 예방 → H2·H3 목차"],
+["/blogdraft","정보성 블로그 초안","/blogdraft 연말정산 → 바로 다듬을 수 있는 초안"],
+["/cardnews","카드뉴스 구성","/cardnews 수면 습관 → 표지 1장 + 본문 5장 문구"],
+["/thumbnail","썸네일 문구 10개","/thumbnail 자취 요리 영상 → 15자 이내 문구 10개"],
+["/caption","인스타그램 게시글","/caption 카페 신메뉴 사진 → 본문 + 해시태그"],
+["/communitypost","유튜브 커뮤니티 글","/communitypost 새 영상 예고 → 커뮤니티 게시물"],
+["THREAD","스레드 글로 나누기","THREAD 긴 칼럼 → 7개로 나눈 스레드"],
+["SCRIPT","영상·발표 대본","SCRIPT 제품 소개 → 60초 쇼츠 대본"],
+["/tweet","짧은 SNS 글","/tweet 신제품 소식 → 한두 문장 게시물"],
+["/oneliner","한 줄 요약","/oneliner 책 리뷰 → 한 줄 평"],
+["/repurpose","여러 채널용으로 재구성","/repurpose 블로그 글 → 카드뉴스·스레드·쇼츠 대본"],
+["/contentschedule","2주 콘텐츠 일정","/contentschedule 베이커리 계정 → 요일별 업로드 계획"],
+["/platform:YouTube","유튜브·쇼츠 대본 형식","/platform:YouTube 리뷰 → 인트로·본론·아웃트로 대본"],
+["/platform:Instagram","피드·릴스·스토리 형식","/platform:Instagram 이벤트 → 피드 글 + 릴스 문구"],
+["/platform:Blog","블로그 포스팅 형식","/platform:Blog 여행 메모 → 소제목 있는 포스팅"],
+["/platform:Email","메일·뉴스레터","/platform:Email 신제품 → 뉴스레터 본문"],
+["/platform:Podcast","팟캐스트 대본","/platform:Podcast 주제 → 진행자 2명 대본"],
+["/emaildraft","업무 메일 제목+본문","/emaildraft 납기 연장 요청 → 메일 제목과 본문"]]},
+
 {id:"gal",t:"갤러리 열기 코드",d:"입력하면 미리보기가 달린 템플릿 목록이 열리고 골라서 생성합니다.",k:R,items:[
 ["/effects","바이럴 영상 효과 87개","아래 ‘바이럴 효과’ 탭이 이 목록입니다"],
 ["/marketing-studio","광고·UGC·포스터 템플릿 649개","아래 ‘마케팅 스튜디오’ 탭에 50개 샘플"],
@@ -546,7 +659,7 @@ const S=[
 ["/katana","레퍼런스 영상 스타일 리믹스","내 영상 + 레퍼런스 → 같은 편집 스타일"]]}
 ];
 const MS_T={product_shots:"제품샷",product_shots_people:"모델+제품",hypermotion:"하이퍼모션 영상",mixed_media:"믹스드미디어 영상","2d_motion":"2D 모션",saas_motion:"SaaS 모션"};
-const TABS=[["all","전체"],["post","포스트 코드"],["cam","카메라 무빙"],["img","광고 이미지"],["card","상세페이지 카드"],["vid","광고 영상"],["hw","할로윈"],["fx","바이럴 효과"],["ms","마케팅 스튜디오"],["wf","워크플로"],["etc","3D·사이트·툴"],["gal","갤러리 코드"]];
+const TABS=[["all","전체"],["post","포스트 코드"],["cam","카메라 무빙"],["img","광고 이미지"],["card","상세페이지 카드"],["vid","광고 영상"],["hw","할로윈"],["novel","소설·스토리"],["write","글쓰기·교정"],["sns","블로그·SNS"],["fx","바이럴 효과"],["ms","마케팅 스튜디오"],["wf","워크플로"],["etc","3D·사이트·툴"],["gal","갤러리 코드"]];
 let G={viral:[],ms:[]},tab="all";
 const $=s=>document.querySelector(s),root=$("#sections"),q=$("#q"),tabs=$("#tabs");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -559,9 +672,10 @@ const hit=a=>!f||a.join(" ").toLowerCase().includes(f);
 for(const s of S){if(tab!=="all"&&tab!==s.id)continue;const items=s.items.filter(hit);if(!items.length)continue;any++;
 const sec=document.createElement("section");sec.innerHTML=head(s.t,items.length,s.d)+'<div class="grid"></div>';const g=sec.lastChild;
 for(const [c,d,ex,a1,a2] of items){const el=document.createElement("div");el.className="card";
-const tag=s.k===X?'<span class="tag x">미등록</span>':'<span class="tag o">등록</span>';
+const tag=s.k===X?'<span class="tag x">미등록</span>':s.k==="gpt"?'<span class="tag g">GPT 단축어</span>':'<span class="tag o">등록</span>';
+const chat=s.k==="gpt"&&ex.includes(" → ")?`<img class="pv" data-chat="${esc(ex)}" alt="${esc(c)} 예시" width="320" height="240">`:"";
 let alt="";if(s.k===X)alt=a1?`<div class="alt">대신 쓸 등록 코드: <span>${esc(a1)}</span>${a2?(a2.startsWith("/")?` · <span>${esc(a2)}</span>`:` 안의 “${esc(a2)}”`):""}</div>`:'<div class="alt">대응하는 등록 코드 없음</div>';
-el.innerHTML=`${window.PV&&PV.has(c)?`<img class="pv" data-pv="${esc(c)}" alt="${esc(c)} 예시 이미지" width="320" height="240">`:""}<span class="code">${esc(c)}</span><span class="desc">${esc(d)}${tag}</span><div class="ex"><i>예시</i> ${esc(ex)}</div>${alt}`;
+el.innerHTML=`${chat}${window.PV&&PV.has(c)?`<img class="pv" data-pv="${esc(c)}" alt="${esc(c)} 예시 이미지" width="320" height="240">`:""}<span class="code">${esc(c)}</span><span class="desc">${esc(d)}${tag}</span><div class="ex"><i>예시</i> ${esc(ex)}</div>${alt}`;
 el.insertBefore(copyBtn(c),el.querySelector(".code").nextSibling);g.appendChild(el)}
 root.appendChild(sec)}
 const gal=(id,list,t,d,label,cmd)=>{if(tab!=="all"&&tab!==id)return;const items=list.filter(x=>hit([x.n,x.d,MS_T[x.d]||"",cmd]));if(!items.length)return;any++;
